@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 150" fill="none">
+  <defs>
+    <linearGradient id="favGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4b896" />
+      <stop offset="100%" stop-color="#8c6a43" />
+    </linearGradient>
+  </defs>
+  <g stroke="url(#favGrad)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="
+      M 50 50
+      C 42 50, 30 54, 28 66
+      C 27 72, 30 75, 33 77
+      C 31 82, 26 86, 26 93
+      C 26 104, 32 120, 50 120
+      C 68 120, 74 104, 74 93
+      C 74 86, 69 82, 67 77
+      C 70 75, 73 72, 72 66
+      C 70 54, 58 50, 50 50 Z
+    " fill="none" stroke-width="3"/>
+    <path d="M 50 8 C 47 8, 44 10, 44 13 C 44 16, 47 18, 50 18" stroke-width="2.5"/>
+    <line x1="50" y1="18" x2="50" y2="50" stroke-width="2"/>
+    <path d="M 40 70 C 41.5 67, 42.5 65, 41.5 63 C 40.5 61, 38.5 62, 38.5 64 C 38.5 69, 36 75, 35 81 C 34 86, 36 89, 38 88" stroke-width="2"/>
+    <path d="M 60 70 C 58.5 67, 57.5 65, 58.5 63 C 59.5 61, 61.5 62, 61.5 64 C 61.5 69, 64 75, 65 81 C 66 86, 64 89, 62 88" stroke-width="2"/>
+  </g>
+</svg>

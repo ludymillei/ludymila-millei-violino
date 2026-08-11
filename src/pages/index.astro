@@ -1,0 +1,726 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Aulas de Violino com Ludymila Millei | Online e Personalizadas"
+  description="Aulas de violino personalizadas para todas as idades com Ludymila Millei. Do clássico ao popular, com metodologia prática e leve. Agende sua aula experimental!"
+>
+  <main>
+    <!-- Header -->
+    <header class="header" id="header">
+      <span class="header-title">AULAS DE VIOLINO</span>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <!-- Violin Illustration -->
+        <div class="violin-icon" aria-hidden="true">
+          <svg viewBox="0 0 100 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="violinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#d4b896" />
+                <stop offset="50%" stop-color="#b8956c" />
+                <stop offset="100%" stop-color="#8c6a43" />
+              </linearGradient>
+              <linearGradient id="goldLine" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#c9ad87" />
+                <stop offset="100%" stop-color="#7a5c37" />
+              </linearGradient>
+              <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+                <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#5c4326" flood-opacity="0.12"/>
+              </filter>
+            </defs>
+
+            <g filter="url(#softGlow)">
+              <!-- Outer Body Outline (Violin Silhouette) -->
+              <!-- Left Side -->
+              <path d="
+                M 50 50
+                C 42 50, 30 54, 28 66
+                C 27 72, 30 75, 33 77
+                C 31 82, 26 86, 26 93
+                C 26 104, 32 120, 50 120
+                C 68 120, 74 104, 74 93
+                C 74 86, 69 82, 67 77
+                C 70 75, 73 72, 72 66
+                C 70 54, 58 50, 50 50 Z
+              " fill="rgba(184, 149, 108, 0.06)" stroke="url(#violinGrad)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- Inner Purfling Line (Decorative double line border) -->
+              <path d="
+                M 50 53
+                C 43 53, 32 57, 30 67
+                C 29 71, 32 74, 34 76
+                C 32 81, 28 85, 28 92
+                C 28 102, 34 117, 50 117
+                C 66 117, 72 102, 72 92
+                C 72 85, 68 81, 66 76
+                C 68 74, 71 71, 70 67
+                C 68 57, 57 53, 50 53 Z
+              " fill="none" stroke="url(#goldLine)" stroke-width="0.6" opacity="0.4"/>
+
+              <!-- Scroll (Volute Spiral at top) -->
+              <path d="
+                M 50 8
+                C 47 8, 44 10, 44 13
+                C 44 16, 47 18, 50 18
+                C 52 18, 54 16, 54 14
+                C 54 12.5, 52.5 11.5, 51 11.5
+                C 50 11.5, 49.5 12, 49.5 12.5
+              " fill="none" stroke="url(#violinGrad)" stroke-width="1.3" stroke-linecap="round"/>
+
+              <!-- Pegbox -->
+              <path d="M 46 16 L 46 32 L 54 32 L 54 16 Z" fill="rgba(140, 106, 67, 0.08)" stroke="url(#violinGrad)" stroke-width="1.1" stroke-linejoin="round"/>
+
+              <!-- Pegs (2 left, 2 right) -->
+              <!-- Left Peg 1 -->
+              <line x1="41" y1="20" x2="46" y2="20" stroke="url(#violinGrad)" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="40" cy="20" r="1.8" fill="url(#violinGrad)"/>
+              <!-- Right Peg 1 -->
+              <line x1="54" y1="23" x2="59" y2="23" stroke="url(#violinGrad)" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="60" cy="23" r="1.8" fill="url(#violinGrad)"/>
+              <!-- Left Peg 2 -->
+              <line x1="41" y1="26" x2="46" y2="26" stroke="url(#violinGrad)" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="40" cy="26" r="1.8" fill="url(#violinGrad)"/>
+              <!-- Right Peg 2 -->
+              <line x1="54" y1="29" x2="59" y2="29" stroke="url(#violinGrad)" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="60" cy="29" r="1.8" fill="url(#violinGrad)"/>
+
+              <!-- Neck -->
+              <line x1="47.5" y1="32" x2="47.5" y2="50" stroke="url(#violinGrad)" stroke-width="1.2"/>
+              <line x1="52.5" y1="32" x2="52.5" y2="50" stroke="url(#violinGrad)" stroke-width="1.2"/>
+
+              <!-- Fingerboard -->
+              <path d="M 46.5 32 L 45.5 76 L 54.5 76 L 53.5 32 Z" fill="rgba(92, 67, 38, 0.15)" stroke="url(#violinGrad)" stroke-width="0.9"/>
+
+              <!-- F-Holes (Classic Italic F shape) -->
+              <!-- Left F-Hole -->
+              <path d="
+                M 40 70
+                C 41.5 67, 42.5 65, 41.5 63
+                C 40.5 61, 38.5 62, 38.5 64
+                C 38.5 69, 36 75, 35 81
+                C 34 86, 36 89, 38 88
+                C 39.5 87, 39 85, 38 84.5
+              " fill="none" stroke="url(#violinGrad)" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="41.5" cy="63.5" r="1.2" fill="url(#violinGrad)"/>
+              <circle cx="36" cy="85.5" r="1.4" fill="url(#violinGrad)"/>
+              <line x1="37" y1="74.5" x2="39" y2="74.5" stroke="url(#violinGrad)" stroke-width="1"/>
+
+              <!-- Right F-Hole -->
+              <path d="
+                M 60 70
+                C 58.5 67, 57.5 65, 58.5 63
+                C 59.5 61, 61.5 62, 61.5 64
+                C 61.5 69, 64 75, 65 81
+                C 66 86, 64 89, 62 88
+                C 60.5 87, 61 85, 62 84.5
+              " fill="none" stroke="url(#violinGrad)" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="58.5" cy="63.5" r="1.2" fill="url(#violinGrad)"/>
+              <circle cx="64" cy="85.5" r="1.4" fill="url(#violinGrad)"/>
+              <line x1="61" y1="74.5" x2="63" y2="74.5" stroke="url(#violinGrad)" stroke-width="1"/>
+
+              <!-- Bridge -->
+              <path d="M 43 83.5 C 46 82.5, 54 82.5, 57 83.5 L 56 86.5 C 52 85.5, 48 85.5, 44 86.5 Z" fill="url(#violinGrad)" opacity="0.8"/>
+
+              <!-- Tailpiece -->
+              <path d="M 46 91 L 43.5 114 C 43.5 116, 56.5 116, 56.5 114 L 54 91 Z" fill="url(#violinGrad)" opacity="0.85"/>
+              <circle cx="50" cy="116" r="1.5" fill="url(#violinGrad)"/>
+
+              <!-- Chinrest (Lower left curve) -->
+              <path d="M 33 104 C 30 110, 36 119, 44 118 C 42 114, 38 108, 33 104 Z" fill="url(#violinGrad)" opacity="0.3"/>
+
+              <!-- 4 Strings -->
+              <line x1="47.5" y1="21" x2="46" y2="113" stroke="#e8d5bf" stroke-width="0.5" opacity="0.7"/>
+              <line x1="49" y1="24" x2="48.5" y2="113" stroke="#e8d5bf" stroke-width="0.5" opacity="0.7"/>
+              <line x1="51" y1="27" x2="51.5" y2="113" stroke="#e8d5bf" stroke-width="0.5" opacity="0.7"/>
+              <line x1="52.5" y1="30" x2="54" y2="113" stroke="#e8d5bf" stroke-width="0.5" opacity="0.7"/>
+            </g>
+          </svg>
+        </div>
+
+        <h1 class="hero-title">Aulas de Violino</h1>
+        <p class="hero-name">com Ludymila Millei</p>
+        <p class="hero-subtitle">PARA TODAS AS IDADES</p>
+      </div>
+    </section>
+
+    <!-- Features Row -->
+    <section class="features" id="diferenciais" aria-label="Diferenciais">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <!-- Computer icon -->
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="6" width="30" height="20" rx="2"/>
+                <line x1="13" y1="30" x2="27" y2="30"/>
+                <line x1="17" y1="26" x2="17" y2="30"/>
+                <line x1="23" y1="26" x2="23" y2="30"/>
+              </svg>
+            </div>
+            <span class="feature-label">Aulas<br/>Online</span>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <!-- Calendar icon -->
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="8" width="28" height="26" rx="2"/>
+                <line x1="6" y1="16" x2="34" y2="16"/>
+                <line x1="14" y1="4" x2="14" y2="12"/>
+                <line x1="26" y1="4" x2="26" y2="12"/>
+                <rect x="11" y="20" width="4" height="4" rx="0.5" fill="currentColor" opacity="0.15" stroke="none"/>
+                <rect x="18" y="20" width="4" height="4" rx="0.5" fill="currentColor" opacity="0.15" stroke="none"/>
+                <rect x="25" y="20" width="4" height="4" rx="0.5" fill="currentColor" opacity="0.15" stroke="none"/>
+                <rect x="11" y="27" width="4" height="4" rx="0.5" fill="currentColor" opacity="0.15" stroke="none"/>
+              </svg>
+            </div>
+            <span class="feature-label">Aulas<br/>personalizadas</span>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <!-- Music note (colcheia) -->
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="15" cy="30" rx="5.5" ry="4" fill="currentColor" opacity="0.85" stroke="none"/>
+                <line x1="20.5" y1="30" x2="20.5" y2="8" stroke-width="1.8"/>
+                <path d="M20.5 8c3.5 1 9 3.5 10.5 8.5" stroke-width="1.8" fill="none"/>
+              </svg>
+            </div>
+            <span class="feature-label">Do clássico<br/>ao popular</span>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon" aria-hidden="true">
+              <!-- Star icon -->
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 5l4.5 9.5L35 16.5l-7.5 7 1.5 10.5L20 29l-9 5 1.5-10.5-7.5-7 10.5-2z"/>
+              </svg>
+            </div>
+            <span class="feature-label">Metodologia<br/>prática e leve</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="como-funciona" aria-label="Como funciona">
+      <div class="container">
+        <h2 class="section-title">COMO FUNCIONAM AS AULAS</h2>
+        <ul class="checklist" role="list">
+          <li class="checklist-item">
+            <span class="check-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span>Aulas individuais e personalizadas</span>
+          </li>
+          <li class="checklist-item">
+            <span class="check-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span>Horários flexíveis</span>
+          </li>
+          <li class="checklist-item">
+            <span class="check-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span>Material de apoio incluso</span>
+          </li>
+          <li class="checklist-item">
+            <span class="check-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span>Acompanhamento e suporte sempre que precisar</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- CTA Section -->
+    <section class="cta" id="agendar" aria-label="Agende sua aula">
+      <div class="container">
+        <a
+          href="https://wa.me/34601490693"
+          class="cta-button"
+          id="cta-whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Agendar aula experimental pelo WhatsApp"
+        >
+          <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+            <line x1="9" y1="2" x2="9" y2="6"/>
+            <line x1="15" y1="2" x2="15" y2="6"/>
+          </svg>
+          AGENDE SUA AULA!
+        </a>
+
+        <p class="cta-subtext">Fale comigo para tirar suas dúvidas!</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+      <div class="container">
+        <p class="footer-text">&copy; {new Date().getFullYear()} Ludymila Millei. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </main>
+</Layout>
+
+<style>
+  /* ========================================
+     Design Tokens
+     ======================================== */
+  :root {
+    --bg-page: #f7f2ec;
+    --bg-hero: #ede6dc;
+    --bg-hero-inner: #e8e0d4;
+
+    --text-dark: #3d2e1f;
+    --text-medium: #6b5b4e;
+    --text-light: #9a8b7c;
+    --text-muted: #b5a898;
+
+    --accent-brown: #a08060;
+    --accent-brown-hover: #8d7050;
+    --accent-gold: #b8996e;
+
+    --border-light: #ddd4c8;
+
+    --white: #ffffff;
+
+    --font-serif: 'Cormorant Garamond', 'Georgia', serif;
+    --font-sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+  }
+
+  /* ========================================
+     Reset & Base
+     ======================================== */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  main {
+    font-family: var(--font-sans);
+    color: var(--text-dark);
+    background-color: var(--bg-page);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    max-width: 520px;
+    margin: 0 auto;
+    min-height: 100vh;
+    box-shadow: 0 0 60px rgba(0,0,0,0.06);
+  }
+
+  .container {
+    padding: 0 28px;
+  }
+
+  /* ========================================
+     Header
+     ======================================== */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 28px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .header-title {
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    color: var(--text-dark);
+  }
+
+  /* ========================================
+     Hero Section
+     ======================================== */
+  .hero {
+    background: linear-gradient(180deg, var(--bg-hero) 0%, var(--bg-hero-inner) 100%);
+    text-align: center;
+    padding: 48px 28px 44px;
+  }
+
+  .hero-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .violin-icon {
+    width: 56px;
+    margin-bottom: 24px;
+    opacity: 0;
+    animation: fadeInDown 0.8s 0.1s ease forwards;
+  }
+
+  .violin-icon svg {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-title {
+    font-family: var(--font-serif);
+    font-size: 2.2rem;
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--text-dark);
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+    opacity: 0;
+    animation: fadeInUp 0.7s 0.25s ease forwards;
+  }
+
+  .hero-name {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--text-medium);
+    margin-bottom: 16px;
+    opacity: 0;
+    animation: fadeInUp 0.7s 0.4s ease forwards;
+  }
+
+  .hero-subtitle {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    color: var(--text-light);
+    text-transform: uppercase;
+    opacity: 0;
+    animation: fadeInUp 0.7s 0.55s ease forwards;
+  }
+
+  /* ========================================
+     Features
+     ======================================== */
+  .features {
+    padding: 36px 20px;
+    background: var(--bg-page);
+  }
+
+  .features .container {
+    padding: 0;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    text-align: center;
+  }
+
+  .feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 4px;
+  }
+
+  .feature-icon {
+    width: 36px;
+    height: 36px;
+    color: var(--text-medium);
+  }
+
+  .feature-icon svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .feature-label {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 400;
+    line-height: 1.35;
+    color: var(--text-medium);
+    letter-spacing: 0.01em;
+  }
+
+  /* ========================================
+     Divider
+     ======================================== */
+  .divider {
+    display: flex;
+    justify-content: center;
+    padding: 0 28px;
+  }
+
+  .divider span {
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: var(--border-light);
+  }
+
+  /* ========================================
+     How It Works
+     ======================================== */
+  .how-it-works {
+    padding: 36px 0;
+    background: var(--bg-page);
+  }
+
+  .section-title {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    color: var(--text-dark);
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  .checklist {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    font-weight: 400;
+    color: var(--text-dark);
+    line-height: 1.4;
+  }
+
+  .check-icon {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-gold);
+  }
+
+  .check-icon svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* ========================================
+     CTA Section
+     ======================================== */
+  .cta {
+    padding: 32px 0 40px;
+    text-align: center;
+    background: var(--bg-page);
+  }
+
+  .cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 16px 24px;
+    background: linear-gradient(135deg, var(--accent-brown) 0%, #8d7050 100%);
+    color: var(--white);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: var(--radius-md);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 16px rgba(160, 128, 96, 0.25);
+  }
+
+  .cta-button:hover {
+    background: linear-gradient(135deg, var(--accent-brown-hover) 0%, #7a6244 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 24px rgba(160, 128, 96, 0.35);
+  }
+
+  .cta-button:active {
+    transform: translateY(0);
+  }
+
+  .cta-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .cta-subtext {
+    margin-top: 24px;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--text-medium);
+  }
+
+  /* ========================================
+     Footer
+     ======================================== */
+  .footer {
+    padding: 24px 0;
+    text-align: center;
+    background: var(--bg-page);
+    border-top: 1px solid var(--border-light);
+  }
+
+  .footer-text {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: var(--text-muted);
+    letter-spacing: 0.03em;
+  }
+
+  /* ========================================
+     Animations
+     ======================================== */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Scroll reveal classes */
+  .feature-item,
+  .checklist-item {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.45s ease, transform 0.45s ease;
+  }
+
+  .feature-item.visible,
+  .checklist-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .section-title {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .section-title.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .cta-button {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.5s ease, background 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .cta-button.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ========================================
+     Responsive - Larger screens
+     ======================================== */
+  @media (min-width: 521px) {
+    main {
+      margin-top: 20px;
+      margin-bottom: 20px;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+  }
+
+  @media (max-width: 380px) {
+    .features-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .hero-title {
+      font-size: 1.9rem;
+    }
+
+    .feature-icon {
+      width: 32px;
+      height: 32px;
+    }
+  }
+</style>
+
+<script>
+  // Intersection Observer for scroll-based reveal animations
+  const observerOptions: IntersectionObserverInit = {
+    threshold: 0.15,
+    rootMargin: '0px 0px -30px 0px'
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const el = entry.target as HTMLElement;
+        const parent = el.parentElement;
+        if (parent) {
+          const siblings = Array.from(parent.children);
+          const idx = siblings.indexOf(el);
+          el.style.transitionDelay = `${idx * 0.08}s`;
+        }
+        el.classList.add('visible');
+        observer.unobserve(el);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.feature-item, .checklist-item, .section-title, .cta-button').forEach(el => {
+    observer.observe(el);
+  });
+</script>

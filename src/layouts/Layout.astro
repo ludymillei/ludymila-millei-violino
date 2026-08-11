@@ -1,0 +1,109 @@
+---
+export interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- SEO Primary Meta Tags -->
+    <title>{title}</title>
+    <meta name="title" content={title} />
+    <meta name="description" content={description} />
+    <meta name="keywords" content="aulas de violino, violino online, professor de violino, aulas de música, Ludymila Millei, violino clássico, violino popular, aulas personalizadas de violino, aprender violino, curso de violino" />
+    <meta name="author" content="Ludymila Millei" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={canonicalURL} />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Ludymila Millei - Aulas de Violino" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={canonicalURL} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+
+    <!-- Favicon (violin SVG inline) -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- JSON-LD Structured Data for AI & Google -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "MusicSchool",
+      "name": "Aulas de Violino com Ludymila Millei",
+      "description": "Aulas de violino personalizadas para todas as idades. Do clássico ao popular, com metodologia prática e leve.",
+      "url": canonicalURL.toString(),
+      "telephone": "+34601490693",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+34601490693",
+        "contactType": "customer service",
+        "availableLanguage": ["Portuguese", "Spanish"]
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Ludymila Millei",
+        "jobTitle": "Professora de Violino"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Aula Experimental de Violino",
+        "description": "Agende uma aula experimental gratuita para conhecer a metodologia.",
+        "availability": "https://schema.org/InStock"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Aulas de Violino",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Course",
+              "name": "Aulas de Violino Online",
+              "description": "Aulas individuais de violino via videoconferência"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Course",
+              "name": "Violino Clássico",
+              "description": "Repertório clássico com técnica apurada"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Course",
+              "name": "Violino Popular",
+              "description": "Repertório popular com abordagem prática"
+            }
+          }
+        ]
+      }
+    })} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
