@@ -12,16 +12,16 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
     <meta name="generator" content={Astro.generator} />
 
     <!-- SEO Primary Meta Tags -->
     <title>{title}</title>
     <meta name="title" content={title} />
     <meta name="description" content={description} />
-    <meta name="keywords" content="aulas de violino, violino online, professor de violino, aulas de música, Ludymila Millei, violino clássico, violino popular, aulas personalizadas de violino, aprender violino, curso de violino" />
+    <meta name="keywords" content="aulas de violino, violino online, professora de violino, aulas particulares violino, Ludymila Millei, violino ao vivo, curso de violino, violino do zero, metodo suzuki violino, violino popular, violino classico" />
     <meta name="author" content="Ludymila Millei" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href={canonicalURL} />
 
     <!-- Open Graph / Facebook -->
@@ -30,78 +30,86 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content="pt_BR" />
-    <meta property="og:site_name" content="Ludymila Millei - Aulas de Violino" />
+    <meta property="og:site_name" content="Ludymila Millei — Aulas de Violino Online" />
 
-    <!-- Twitter -->
+    <!-- Twitter Card -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content={canonicalURL} />
     <meta property="twitter:title" content={title} />
     <meta property="twitter:description" content={description} />
 
-    <!-- Favicon (violin SVG inline) -->
+    <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Google Fonts -->
+    <!-- Premium Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
 
-    <!-- JSON-LD Structured Data for AI & Google -->
-    <script type="application/ld+json" set:html={JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "MusicSchool",
-      "name": "Aulas de Violino com Ludymila Millei",
-      "description": "Aulas de violino personalizadas para todas as idades. Do clássico ao popular, com metodologia prática e leve.",
-      "url": canonicalURL.toString(),
-      "telephone": "+34601490693",
-      "contactPoint": {
-        "@type": "ContactPoint",
+    <!-- JSON-LD Structured Data for AI & Google Search -->
+    <script type="application/ld+json" set:html={JSON.stringify([
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Ludymila Millei — Aulas de Violino",
+        "description": description,
+        "url": canonicalURL.toString(),
         "telephone": "+34601490693",
-        "contactType": "customer service",
-        "availableLanguage": ["Portuguese", "Spanish"]
+        "sameAs": [
+          "https://wa.me/34601490693"
+        ],
+        "founder": {
+          "@type": "Person",
+          "name": "Ludymila Millei",
+          "jobTitle": "Professora de Violino"
+        },
+        "offers": {
+          "@type": "Offer",
+          "name": "Aula Experimental de Violino",
+          "description": "Aula experimental personalizada de violino online e ao vivo com Ludymila Millei.",
+          "availability": "https://schema.org/InStock",
+          "url": "https://wa.me/34601490693"
+        }
       },
-      "founder": {
-        "@type": "Person",
-        "name": "Ludymila Millei",
-        "jobTitle": "Professora de Violino"
-      },
-      "offers": {
-        "@type": "Offer",
-        "name": "Aula Experimental de Violino",
-        "description": "Agende uma aula experimental gratuita para conhecer a metodologia.",
-        "availability": "https://schema.org/InStock"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Aulas de Violino",
-        "itemListElement": [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
           {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Course",
-              "name": "Aulas de Violino Online",
-              "description": "Aulas individuais de violino via videoconferência"
+            "@type": "Question",
+            "name": "As aulas de violino são online e ao vivo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim! Todas as aulas são 100% individuais, online e ao vivo em tempo real, permitindo correção imediata de postura e acompanhamento direto com a professora Ludymila Millei."
             }
           },
           {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Course",
-              "name": "Violino Clássico",
-              "description": "Repertório clássico com técnica apurada"
+            "@type": "Question",
+            "name": "Preciso ter um violino antes de começar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não necessariamente. Na primeira aula de orientação, ajudamos a escolher e indicar o melhor violino para o seu tamanho e orçamento."
             }
           },
           {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Course",
-              "name": "Violino Popular",
-              "description": "Repertório popular com abordagem prática"
+            "@type": "Question",
+            "name": "É possível aprender violino do zero em qualquer idade?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Com certeza! A metodologia é prática, leve e personalizada para crianças, jovens e adultos de todas as idades, mesmo que nunca tenham tocado nenhum instrumento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona o agendamento de aulas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Os horários são flexíveis e adaptados à sua rotina. É só clicar no botão de agendamento e combinar pelo WhatsApp."
             }
           }
         ]
       }
-    })} />
+    ])} />
   </head>
   <body>
     <slot />
